@@ -1,0 +1,289 @@
+body{
+    background-color: rgb(237, 232, 232);
+}
+main{
+    display:grid;
+    grid-template-columns: 1fr 5fr;
+    grid-gap: 20px;
+    padding: 20px;
+
+}
+.left{
+    background-color: black;
+    color: white;
+    padding:20px;
+    border-radius:5px;
+    display:flex;
+    flex-direction: column;
+    position: sticky;
+    height: 80vh;
+    top:0;
+}
+.profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+}
+.profile img{
+    width: 60%;
+    height: auto;
+    border-radius: 50%;
+}
+.profile p{
+    font-size: 20px;
+    color: white;
+    font-weight: 250;
+    margin-bottom: 40px;
+}
+.nav {
+    display: flex;
+    color: white;
+    padding-right: 20px;
+    font-size: 150px;
+    margin-left: 10px;
+    margin-bottom: 40px;
+}
+.nav:hover{
+    color:gold;
+}
+.nav > a,i{
+    padding-left: 20px;
+    font-weight: 400;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+.nav a:hover{
+    color: grey;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+header> h1{
+    margin-left: 50px;
+    margin-top: 5px;
+    font-size: 35px;
+    font-weight: 700;
+    font-style: oblique;
+}
+header > input{
+    margin-right: 10%;
+    width: 200px;
+    height: 25px;
+    border-radius: 10px;
+    border-color: lightgrey
+}
+article h2:hover{
+    text-decoration: underline;
+    font-size: 32px;
+
+}
+#board{
+    width: 75%;
+    border-radius: 25px;
+    background-color: white;
+    padding: 10px;
+    margin-left: 50px;
+}
+#board img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    max-height: 65vh;
+    margin: 0 auto
+}
+#data>h2{
+    text-align:center;
+    text-decoration: underline;
+}
+.card-con{
+    display:flex;
+    justify-content: space-between;
+    gap:10px;
+    flex-wrap: wrap;
+    font-family: ShortBaby;
+    padding: 10px;
+    margin-left: 50px;
+    margin-right:70px;
+}
+.card{
+    height: 100px;
+    width: 180px;
+    border-radius: 20px;   
+}
+.card1{
+    background-color: rgb(229, 208, 181);
+}
+.card2{
+    background-color: lightyellow;
+}
+.card3{
+    background-color: beige
+}
+.card4{
+    background-color: bisque
+    
+}
+.card>i{
+    margin-left: 150px;
+    margin-top: 20px;
+    color: black;
+}
+.cardHead{
+    margin-left: 10px;
+    font-size: 18px;
+    margin: 0px;
+}
+.cardData{
+    margin-top: 4px;
+    font-size: 16px;
+    margin-left: 10px;
+}
+table{
+    width: 95%;
+    border-collapse: collapse;
+    border-radius: 20px;
+    background-color: white;
+}
+table th, table td{
+    padding: 15px 100px;
+    text-align: left;
+}
+table th{
+    background-color:bisque;
+    font-weight: 600;
+}
+table tbody tr:hover {
+    background-color: lightgrey;
+}
+#schedule{
+    background-color: white;
+    border-radius: 30px;
+    height: 450px;
+    margin-top: 80px;
+    overflow-y: scroll;
+    max-height: 400px;
+    margin-left: 70px;
+}
+.schedule-head{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.schedule-head > h3{
+    margin-left: 20px;
+    font-size: 25px;
+    font-weight: 600; 
+    margin-top: 0;
+    padding-top: 0;  
+}
+.schedule-head p{
+    margin-right: 20px;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 0;
+}
+.meets{
+    margin-top: 0;
+    margin-bottom: 1px;
+    margin-left: 10px;
+}
+.head{
+    font-size: 20px;
+    font-weight: 600;
+}
+.detail{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(192, 190, 190)
+}
+.schedule-details div:nth-child(odd){
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-left: 3px solid bisque;
+
+}
+.schedule-details div:nth-child(even){
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-left: 3px solid rgb(248, 180, 97);
+}
+#contact>h2{
+    text-align: center;
+    text-decoration: underline;
+}
+.contact-inner{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-left:20px;
+    margin-top:20px;
+    margin-bottom: 20px;
+}
+iframe{
+    border-radius: 20px;
+    width:100%;
+    height:100%
+}
+.feedback-form{
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    height:100%
+}
+.feedback-form h2{
+    margin-top:0;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+.feedback-form input[type="text"], .feedback-form input[type="email"], .feedback-form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing:border-box;
+}
+.feedback-form textarea{
+    resize: vertical;
+    height: 100px;
+}
+.feedback-form button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+footer{
+    width:100%;
+    background-color:  black;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+footer div{
+    margin-bottom: 10px;
+}
+footer a{
+    color: white;
+    font-size: 24px;
+    margin: 0 10px;
+}
+footer a:hover{
+    color: lightgrey;
+}
+footer a:first-child{
+    margin-left: 0;
+}
+footer a:last-child{
+    margin-right: 0;
+}
